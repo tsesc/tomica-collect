@@ -20,8 +20,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "cars:カーズ トミカ C-14 メーター (20周年記念タイプ)": {
     "confirmed_retired": true,
@@ -44,8 +44,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "cars:カーズ トミカ SP クルーズ・ラミレス（20周年記念タイプ）": {
     "confirmed_retired": true,
@@ -68,8 +68,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 3
+    "last_checked": "2026-12-19",
+    "miss_count": 4
   },
   "cars:カーズ トミカ SP ジャクソン・ストーム（20周年記念タイプ）": {
     "confirmed_retired": true,
@@ -92,8 +92,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 3
+    "last_checked": "2026-12-19",
+    "miss_count": 4
   },
   "cars:カーズ トミカ でるでるバケツ ライトニング・マックィーンver.": {
     "confirmed_retired": true,
@@ -116,8 +116,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 3
+    "last_checked": "2026-12-19",
+    "miss_count": 4
   },
   "cars:カーズ トミカ アドベントカレンダー２０２６": {
     "confirmed_retired": true,
@@ -140,8 +140,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "cars:カーズ トミカ ライトニング・マックィーン ピストン・カップ付き （ライトニング・マックィーンデイ 2026特別仕様）": {
     "confirmed_retired": true,
@@ -164,8 +164,79 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
+  },
+  "cars:カーズ トミカ 洗車場": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "カーズ トミカ 洗車場",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cars_carwash_01.webp",
+      "is_first_edition": false,
+      "manufacturer": null,
+      "metadata": {
+        "yymm": "2611"
+      },
+      "model_number": "",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "cars",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
+  },
+  "disney:ディズニートミカパレード SP ドナルドダック（クリスマスエディション2026）": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "ディズニートミカパレード SP ドナルドダック（クリスマスエディション2026）",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_donald_xmas2026_01.webp",
+      "is_first_edition": false,
+      "manufacturer": null,
+      "metadata": {
+        "price_jpy": 1100,
+        "yymm": "2611"
+      },
+      "model_number": "",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "disney",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
+  },
+  "disney:ディズニートミカパレード SP ミッキーマウス（クリスマスエディション2026）": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "ディズニートミカパレード SP ミッキーマウス（クリスマスエディション2026）",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_mickey_xmas2026_01.webp",
+      "is_first_edition": false,
+      "manufacturer": null,
+      "metadata": {
+        "price_jpy": 1100,
+        "yymm": "2611"
+      },
+      "model_number": "",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "disney",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
   },
   "disney:ドリームトミカ No.180 ディズニートミカパレード トイ・ストーリー５": {
     "confirmed_retired": true,
@@ -188,8 +259,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ SP ディズニーモータース キュビット エイリアン": {
     "confirmed_retired": true,
@@ -212,8 +283,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ SP ディズニーモータース ジョリーフロート トイ・ストーリー５": {
     "confirmed_retired": true,
@@ -236,8 +307,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ SP ディズニーモータース チムチム フォーキー": {
     "confirmed_retired": true,
@@ -260,8 +331,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ SP ディズニーモータース ドリームジャーニー ウッディ": {
     "confirmed_retired": true,
@@ -284,8 +355,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ SP ディズニーモータース ドリームスターII バズ・ライトイヤー": {
     "confirmed_retired": true,
@@ -308,8 +379,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ SP ディズニーモータース ハイハットクラシック ウッディ": {
     "confirmed_retired": true,
@@ -332,8 +403,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ SP ディズニーモータース ポピンズ ボー・ピープ": {
     "confirmed_retired": true,
@@ -356,8 +427,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ くまのプーさん＆フレンズセット": {
     "confirmed_retired": true,
@@ -380,8 +451,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "disney:ドリームトミカ ディズニーモータース グランドドリームキャリー くまのプーさん": {
     "confirmed_retired": true,
@@ -404,8 +475,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "disney:ドリームトミカ ディズニーモータース トイズキャリー トイ・ストーリー５": {
     "confirmed_retired": true,
@@ -428,8 +499,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ディズニーモータース パルズトランポ トイ・ストーリー５ ウッディ": {
     "confirmed_retired": true,
@@ -452,8 +523,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ディズニーモータース パルズトランポ トイ・ストーリー５ ジェシー": {
     "confirmed_retired": true,
@@ -476,8 +547,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ディズニーモータース パルズトランポ トイ・ストーリー５ バズ・ライトイヤー": {
     "confirmed_retired": true,
@@ -500,8 +571,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー SP エイリアン＆スペースクレーン": {
     "confirmed_retired": true,
@@ -524,8 +595,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー SP ジェシー＆アンディのおもちゃ箱": {
     "confirmed_retired": true,
@@ -548,8 +619,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー SP スリンキー・ドッグ＆ダンボールトイボックス": {
     "confirmed_retired": true,
@@ -572,8 +643,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー SP ハム＆アンディのイス": {
     "confirmed_retired": true,
@@ -596,8 +667,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー SP ボー・ピープ＆スカンクカー": {
     "confirmed_retired": true,
@@ -620,8 +691,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー SP レックス＆スケートボード": {
     "confirmed_retired": true,
@@ -644,8 +715,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー５ SP ウッディ＆ブルズアイ": {
     "confirmed_retired": true,
@@ -668,8 +739,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー５ SP ジェシー＆ブルズアイ": {
     "confirmed_retired": true,
@@ -692,8 +763,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー５ SP ハイテク版 バズ・ライトイヤー＆宇宙船": {
     "confirmed_retired": true,
@@ -716,8 +787,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "disney:ドリームトミカ ライドオン トイ・ストーリー５ バズ・ライトイヤー 宇宙船ケース ハイテク版": {
     "confirmed_retired": true,
@@ -740,8 +811,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "dream:DREAM TOMICA CONVERSE ALL STAR COLLECTION VOL.1": {
     "confirmed_retired": true,
@@ -764,8 +835,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "dream:ドリームトミカ NO.164 マリオカート ワールド マリオ": {
     "confirmed_retired": true,
@@ -788,8 +859,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "dream:ドリームトミカ SP まいぜんシスターズ ぜんいち＆マイッキー": {
     "confirmed_retired": true,
@@ -813,8 +884,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "dream:ドリームトミカ SP トミカとトム トミカだいすき": {
     "confirmed_retired": true,
@@ -838,8 +909,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "dream:ドリームトミカ SP トミカとトム トミカであそぼう": {
     "confirmed_retired": true,
@@ -863,8 +934,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "dream:ドリームトミカ SP トミカとトム トムときょうりゅう": {
     "confirmed_retired": true,
@@ -888,8 +959,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "dream:ドリームトミカ SP マリオカート ワールド ヨッシー": {
     "confirmed_retired": true,
@@ -912,8 +983,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "giftset:トミカタウンをパトロール！ トミカ警察車両セット": {
     "confirmed_retired": true,
@@ -936,8 +1007,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "premium:05 ランボルギーニ ミウラ P400S": {
     "confirmed_retired": true,
@@ -961,8 +1032,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "premium:13 トヨタ カローラ レビン（AE92）": {
     "confirmed_retired": true,
@@ -986,11 +1057,11 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "premium:15 トヨタ ハイエース": {
-    "confirmed_retired": false,
+    "confirmed_retired": true,
     "first_missed": "2026-11-21",
     "item": {
       "body_color": [],
@@ -1010,8 +1081,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 1
+    "last_checked": "2026-12-19",
+    "miss_count": 2
   },
   "premium:23 トヨタ セリカ GT-FOUR RC": {
     "confirmed_retired": true,
@@ -1035,8 +1106,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "premium:24 トヨタ マークX 覆面パトロールカー": {
     "confirmed_retired": true,
@@ -1060,8 +1131,32 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 3
+    "last_checked": "2026-12-19",
+    "miss_count": 4
+  },
+  "premium:29 ホンダ S660": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "29 ホンダ S660",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_01.webp",
+      "is_first_edition": false,
+      "manufacturer": "Honda",
+      "metadata": {
+        "features": "サスペンション/左右ドア開閉",
+        "yymm": "2611"
+      },
+      "model_number": "",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "premium",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
   },
   "premium:Lamborghini 3 MODELS Collection": {
     "confirmed_retired": true,
@@ -1084,8 +1179,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "premium:tomicaトランスポーター 日産 NISSAN GT-R NISMO Special edition": {
     "confirmed_retired": true,
@@ -1108,8 +1203,33 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
+  },
+  "premium:トミカプレミアムＲａｃｉｎｇ #23 MOTUL AUTECH GT-R": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "トミカプレミアムＲａｃｉｎｇ #23 MOTUL AUTECH GT-R",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_23_motul_01.webp",
+      "is_first_edition": false,
+      "manufacturer": null,
+      "metadata": {
+        "features": "左右ドア開閉",
+        "price_jpy": 1980,
+        "yymm": "2611"
+      },
+      "model_number": "",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "premium",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
   },
   "premium:トミカプレミアムＲａｃｉｎｇ GR GT3": {
     "confirmed_retired": true,
@@ -1133,8 +1253,33 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
+  },
+  "premium:トミカプレミアムＲａｃｉｎｇ カストロール トムス スープラ 36号車": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "トミカプレミアムＲａｃｉｎｇ カストロール トムス スープラ 36号車",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_castrol_toms_supra36_01.webp",
+      "is_first_edition": false,
+      "manufacturer": null,
+      "metadata": {
+        "features": "左右ドア開閉",
+        "price_jpy": 1980,
+        "yymm": "2611"
+      },
+      "model_number": "",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "premium",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
   },
   "premium:トミカプレミアムＲａｃｉｎｇ マツダ 787B": {
     "confirmed_retired": true,
@@ -1158,8 +1303,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "premium:トミカプレミアムＲａｃｉｎｇ マツダ 787B 18号車": {
     "confirmed_retired": true,
@@ -1183,11 +1328,11 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 10 よろしくメカドック セリカ XX": {
-    "confirmed_retired": false,
+    "confirmed_retired": true,
     "first_missed": "2026-11-21",
     "item": {
       "body_color": [],
@@ -1208,8 +1353,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 1
+    "last_checked": "2026-12-19",
+    "miss_count": 2
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 13 トイ・ストーリー ピザ・プラネットトラック": {
     "confirmed_retired": true,
@@ -1233,8 +1378,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 14 昴と彗星 SUBARU BRZ（佐藤 昴）": {
     "confirmed_retired": true,
@@ -1258,8 +1403,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 3
+    "last_checked": "2026-12-19",
+    "miss_count": 4
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 爆走兄弟レッツ＆ゴー!! ミニ四駆 スピンコブラ": {
     "confirmed_retired": true,
@@ -1282,8 +1427,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 爆走兄弟レッツ＆ゴー!! ミニ四駆 ブロッケンギガント": {
     "confirmed_retired": true,
@@ -1307,8 +1452,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 爆走兄弟レッツ＆ゴー!! ミニ四駆 プロトセイバーエボリューション": {
     "confirmed_retired": true,
@@ -1332,8 +1477,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 爆走兄弟レッツ＆ゴー!! ミニ四駆 レイスティンガー": {
     "confirmed_retired": true,
@@ -1357,8 +1502,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 頭文字D ホンダ シビック SiR-II（EG6）（庄司 慎吾）": {
     "confirmed_retired": true,
@@ -1382,8 +1527,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "premium:トミカプレミアムｕｎｌｉｍｉｔｅｄ 頭文字D 日産 スカイライン GT-R（BNR32）（中里 毅）": {
     "confirmed_retired": true,
@@ -1407,8 +1552,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "premium:ｔｏｍｉｃａトランスポーター グッドスマイル 初音ミク AMG 2024 Ver.": {
     "confirmed_retired": true,
@@ -1431,8 +1576,57 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
+  },
+  "premium:ｔｏｍｉｃａトランスポーター レイブリッグ NSX-GT": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "ｔｏｍｉｃａトランスポーター レイブリッグ NSX-GT",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_tp_raybrig_nsxgt_01.webp",
+      "is_first_edition": false,
+      "manufacturer": null,
+      "metadata": {
+        "price_jpy": 3300,
+        "yymm": "2611"
+      },
+      "model_number": "",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "premium",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
+  },
+  "regular:No.114": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "植木屋さんトラック",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_114_01.webp",
+      "is_first_edition": false,
+      "manufacturer": null,
+      "metadata": {
+        "features": "サスペンション/後ろアオリ開閉/合板・剪定枝・梯子積み下ろし",
+        "price_jpy": 594,
+        "yymm": "2611"
+      },
+      "model_number": "No.114",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "regular",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
   },
   "regular:No.132": {
     "confirmed_retired": true,
@@ -1456,8 +1650,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "regular:No.136": {
     "confirmed_retired": true,
@@ -1480,8 +1674,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "regular:No.19": {
     "confirmed_retired": true,
@@ -1505,8 +1699,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "regular:No.24": {
     "confirmed_retired": true,
@@ -1530,11 +1724,11 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "regular:No.30": {
-    "confirmed_retired": false,
+    "confirmed_retired": true,
     "first_missed": "2026-11-21",
     "item": {
       "body_color": [],
@@ -1554,11 +1748,11 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 1
+    "last_checked": "2026-12-19",
+    "miss_count": 2
   },
   "regular:No.34": {
-    "confirmed_retired": false,
+    "confirmed_retired": true,
     "first_missed": "2026-11-21",
     "item": {
       "body_color": [],
@@ -1579,8 +1773,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 1
+    "last_checked": "2026-12-19",
+    "miss_count": 2
   },
   "regular:No.52": {
     "confirmed_retired": true,
@@ -1604,8 +1798,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "regular:No.57": {
     "confirmed_retired": true,
@@ -1629,8 +1823,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "regular:No.59": {
     "confirmed_retired": true,
@@ -1653,8 +1847,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "regular:No.6": {
     "confirmed_retired": true,
@@ -1678,8 +1872,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 3
+    "last_checked": "2026-12-19",
+    "miss_count": 4
   },
   "regular:No.76": {
     "confirmed_retired": true,
@@ -1703,8 +1897,33 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 3
+    "last_checked": "2026-12-19",
+    "miss_count": 4
+  },
+  "regular:No.85": {
+    "confirmed_retired": false,
+    "first_missed": "2026-12-19",
+    "item": {
+      "body_color": [],
+      "car_name": "スバル フォレスター",
+      "car_name_en": null,
+      "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_01.webp",
+      "is_first_edition": false,
+      "manufacturer": "Subaru",
+      "metadata": {
+        "features": "サスペンション",
+        "price_jpy": 594,
+        "yymm": "2611"
+      },
+      "model_number": "No.85",
+      "release_date": "2026-11-01",
+      "retired": false,
+      "series": "regular",
+      "source": "official",
+      "vehicle_type": null
+    },
+    "last_checked": "2026-12-19",
+    "miss_count": 1
   },
   "regular:No.93": {
     "confirmed_retired": true,
@@ -1728,8 +1947,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "town:スクランブルポリスステーション": {
     "confirmed_retired": true,
@@ -1752,11 +1971,11 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 4
+    "last_checked": "2026-12-19",
+    "miss_count": 5
   },
   "town:スクランブルポリスパーキング30 スペシャルセット（トミカ4台付き）": {
-    "confirmed_retired": false,
+    "confirmed_retired": true,
     "first_missed": "2026-11-21",
     "item": {
       "body_color": [],
@@ -1776,8 +1995,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 1
+    "last_checked": "2026-12-19",
+    "miss_count": 2
   },
   "town:トミカ アドベントカレンダー2026": {
     "confirmed_retired": true,
@@ -1800,8 +2019,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 2
+    "last_checked": "2026-12-19",
+    "miss_count": 3
   },
   "town:トミカタウン ヤマト運輸営業所（トミカ、配達員、小物付き）": {
     "confirmed_retired": true,
@@ -1824,8 +2043,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "town:トミカビークルタウン 変形ショベルカー（トミカ付き）": {
     "confirmed_retired": true,
@@ -1848,8 +2067,8 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "town:トミカビークルタウン 変形パトロールカー（トミカ付き）": {
     "confirmed_retired": true,
@@ -1872,11 +2091,11 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 5
+    "last_checked": "2026-12-19",
+    "miss_count": 6
   },
   "town:変形出動！スクランブルデカパトロールカー": {
-    "confirmed_retired": false,
+    "confirmed_retired": true,
     "first_missed": "2026-11-21",
     "item": {
       "body_color": [],
@@ -1896,7 +2115,7 @@
       "source": "official",
       "vehicle_type": null
     },
-    "last_checked": "2026-11-21",
-    "miss_count": 1
+    "last_checked": "2026-12-19",
+    "miss_count": 2
   }
 }

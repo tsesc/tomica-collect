@@ -1,16 +1,17 @@
 [
   {
     "body_color": [],
-    "car_name": "カーズ トミカ 洗車場",
+    "car_name": "カーズ トミカ C-22 ライトニング・マックィーン(JVМタイプ)",
     "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cars_carwash_01.webp",
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_cars_jvm_c22_mcqueen_01.webp",
     "is_first_edition": false,
     "manufacturer": null,
     "metadata": {
-      "yymm": "2611"
+      "price_jpy": 935,
+      "yymm": "2703"
     },
     "model_number": "",
-    "release_date": "2026-11-01",
+    "release_date": "2027-03-01",
     "retired": false,
     "series": "cars",
     "source": "official",
@@ -18,17 +19,89 @@
   },
   {
     "body_color": [],
-    "car_name": "ディズニートミカパレード SP ドナルドダック（クリスマスエディション2026）",
+    "car_name": "カーズ トミカ C-24 メーター(JVМタイプ)",
     "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_donald_xmas2026_01.webp",
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_cars_jvm_c24_mater_01.webp",
+    "is_first_edition": false,
+    "manufacturer": null,
+    "metadata": {
+      "price_jpy": 935,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "cars",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "カーズ トミカ C-25 日産 スカイライン GT-R ケンタ(JVМタイプ)",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_cars_jvm_c25_kenta_01.webp",
+    "is_first_edition": false,
+    "manufacturer": "Nissan",
+    "metadata": {
+      "price_jpy": 1100,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "cars",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "カーズ トミカ C-29 トヨタ スープラ ショウタ(JVМタイプ)",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_cars_jvm_c29_shota_01.webp",
+    "is_first_edition": false,
+    "manufacturer": "Toyota",
+    "metadata": {
+      "price_jpy": 1100,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "cars",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "カーズ トミカ C-30 ホンダ NSX-R タツヤ(JVМタイプ)",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_cars_jvm_c30_tatsuya_01.webp",
+    "is_first_edition": false,
+    "manufacturer": "Honda",
+    "metadata": {
+      "price_jpy": 1100,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "cars",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "ドリームトミカ No.179 ディズニーモータース エクスクルーザー ドナルドダック",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2702/pic_disney_dm_excruser_donald_01.webp",
     "is_first_edition": false,
     "manufacturer": null,
     "metadata": {
       "price_jpy": 1100,
-      "yymm": "2611"
+      "yymm": "2702"
     },
     "model_number": "",
-    "release_date": "2026-11-01",
+    "release_date": "2027-02-01",
     "retired": false,
     "series": "disney",
     "source": "official",
@@ -36,19 +109,91 @@
   },
   {
     "body_color": [],
-    "car_name": "ディズニートミカパレード SP ミッキーマウス（クリスマスエディション2026）",
+    "car_name": "DREAM TOMICA CONVERSE ALL STAR COLLECTION VOL.2",
     "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_mickey_xmas2026_01.webp",
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2702/pic_dream_converse_asc02_01.webp",
     "is_first_edition": false,
     "manufacturer": null,
     "metadata": {
       "price_jpy": 1100,
-      "yymm": "2611"
+      "yymm": "2702"
     },
     "model_number": "",
-    "release_date": "2026-11-01",
+    "release_date": "2027-02-01",
     "retired": false,
-    "series": "disney",
+    "series": "dream",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "ドリームトミカ SP ハイキュー!! 伊達工業高校 (青根 高伸）",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_dream_sp_haikyu_date_01.webp",
+    "is_first_edition": false,
+    "manufacturer": null,
+    "metadata": {
+      "price_jpy": 880,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "dream",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "ドリームトミカ SP ハイキュー!! 烏野高校 (日向 翔陽）",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_dream_sp_haikyu_karasuno_01.webp",
+    "is_first_edition": false,
+    "manufacturer": null,
+    "metadata": {
+      "price_jpy": 880,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "dream",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "ドリームトミカ SP ハイキュー!! 白鳥沢学園高校 (牛島 若利）",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_dream_sp_haikyu_shiratorizawa_01.webp",
+    "is_first_edition": false,
+    "manufacturer": null,
+    "metadata": {
+      "price_jpy": 880,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "dream",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "ドリームトミカ SP ハイキュー!! 青葉城西高校 (及川 徹）",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2703/pic_dream_sp_haikyu_aoba_01.webp",
+    "is_first_edition": false,
+    "manufacturer": null,
+    "metadata": {
+      "price_jpy": 880,
+      "yymm": "2703"
+    },
+    "model_number": "",
+    "release_date": "2027-03-01",
+    "retired": false,
+    "series": "dream",
     "source": "official",
     "vehicle_type": null
   },
@@ -110,24 +255,6 @@
   },
   {
     "body_color": [],
-    "car_name": "29 ホンダ S660",
-    "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_01.webp",
-    "is_first_edition": false,
-    "manufacturer": "Honda",
-    "metadata": {
-      "features": "サスペンション/左右ドア開閉",
-      "yymm": "2611"
-    },
-    "model_number": "",
-    "release_date": "2026-11-01",
-    "retired": false,
-    "series": "premium",
-    "source": "official",
-    "vehicle_type": null
-  },
-  {
-    "body_color": [],
     "car_name": "35 マツダ RX-8",
     "car_name_en": null,
     "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tp_35_mazda_rx8_01.webp",
@@ -147,18 +274,36 @@
   },
   {
     "body_color": [],
-    "car_name": "トミカプレミアムＲａｃｉｎｇ #23 MOTUL AUTECH GT-R",
+    "car_name": "37 日産 フェアレディZ (RZ34)",
     "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_23_motul_01.webp",
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2702/pic_tp_37_nissan_fairladyz_rz34_01.webp",
+    "is_first_edition": false,
+    "manufacturer": "Nissan",
+    "metadata": {
+      "features": "サスペンション、左右ドア開閉",
+      "price_jpy": 990,
+      "yymm": "2702"
+    },
+    "model_number": "",
+    "release_date": "2027-02-01",
+    "retired": false,
+    "series": "premium",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
+    "car_name": "FERRARI CARS 3 MODELS Collection",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2702/pic_tp_ferrari_3mc_01.webp",
     "is_first_edition": false,
     "manufacturer": null,
     "metadata": {
-      "features": "左右ドア開閉",
-      "price_jpy": 1980,
-      "yymm": "2611"
+      "price_jpy": 3520,
+      "yymm": "2702"
     },
     "model_number": "",
-    "release_date": "2026-11-01",
+    "release_date": "2027-02-01",
     "retired": false,
     "series": "premium",
     "source": "official",
@@ -178,25 +323,6 @@
     },
     "model_number": "",
     "release_date": "2027-01-01",
-    "retired": false,
-    "series": "premium",
-    "source": "official",
-    "vehicle_type": null
-  },
-  {
-    "body_color": [],
-    "car_name": "トミカプレミアムＲａｃｉｎｇ カストロール トムス スープラ 36号車",
-    "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_castrol_toms_supra36_01.webp",
-    "is_first_edition": false,
-    "manufacturer": null,
-    "metadata": {
-      "features": "左右ドア開閉",
-      "price_jpy": 1980,
-      "yymm": "2611"
-    },
-    "model_number": "",
-    "release_date": "2026-11-01",
     "retired": false,
     "series": "premium",
     "source": "official",
@@ -278,19 +404,20 @@
   },
   {
     "body_color": [],
-    "car_name": "ｔｏｍｉｃａトランスポーター レイブリッグ NSX-GT",
+    "car_name": "ホンダ CR-V",
     "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_tp_raybrig_nsxgt_01.webp",
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2702/pic_027_01.webp",
     "is_first_edition": false,
-    "manufacturer": null,
+    "manufacturer": "Honda",
     "metadata": {
-      "price_jpy": 3300,
-      "yymm": "2611"
+      "features": "サスペンション",
+      "price_jpy": 594,
+      "yymm": "2702"
     },
-    "model_number": "",
-    "release_date": "2026-11-01",
+    "model_number": "No.27",
+    "release_date": "2027-02-01",
     "retired": false,
-    "series": "premium",
+    "series": "regular",
     "source": "official",
     "vehicle_type": null
   },
@@ -334,25 +461,6 @@
   },
   {
     "body_color": [],
-    "car_name": "スバル フォレスター",
-    "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_01.webp",
-    "is_first_edition": false,
-    "manufacturer": "Subaru",
-    "metadata": {
-      "features": "サスペンション",
-      "price_jpy": 594,
-      "yymm": "2611"
-    },
-    "model_number": "No.85",
-    "release_date": "2026-11-01",
-    "retired": false,
-    "series": "regular",
-    "source": "official",
-    "vehicle_type": null
-  },
-  {
-    "body_color": [],
     "car_name": "日産 フェアレディZ",
     "car_name_en": null,
     "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_088_01.webp",
@@ -372,6 +480,25 @@
   },
   {
     "body_color": [],
+    "car_name": "テスラ モデル S",
+    "car_name_en": null,
+    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2702/pic_098_01.webp",
+    "is_first_edition": false,
+    "manufacturer": null,
+    "metadata": {
+      "features": "サスペンション",
+      "price_jpy": 594,
+      "yymm": "2702"
+    },
+    "model_number": "No.98",
+    "release_date": "2027-02-01",
+    "retired": false,
+    "series": "regular",
+    "source": "official",
+    "vehicle_type": null
+  },
+  {
+    "body_color": [],
     "car_name": "日産 キックス",
     "car_name_en": null,
     "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2701/pic_112_01.webp",
@@ -384,25 +511,6 @@
     },
     "model_number": "No.112",
     "release_date": "2027-01-01",
-    "retired": false,
-    "series": "regular",
-    "source": "official",
-    "vehicle_type": null
-  },
-  {
-    "body_color": [],
-    "car_name": "植木屋さんトラック",
-    "car_name_en": null,
-    "image_url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_114_01.webp",
-    "is_first_edition": false,
-    "manufacturer": null,
-    "metadata": {
-      "features": "サスペンション/後ろアオリ開閉/合板・剪定枝・梯子積み下ろし",
-      "price_jpy": 594,
-      "yymm": "2611"
-    },
-    "model_number": "No.114",
-    "release_date": "2026-11-01",
     "retired": false,
     "series": "regular",
     "source": "official",
